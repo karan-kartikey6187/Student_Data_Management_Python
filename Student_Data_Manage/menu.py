@@ -6,9 +6,11 @@ def main_menu():
         print("3. Update")
         print("4. Delete")
         print("5. Exit")
-        choice = input("Please Enter Your Choice: ")
-
-        if choice.isdigit():
-            return int(choice)
-        else:
-            print("Please enter number only.")
+        try:
+            choice = input("Please Enter Your Choice: ") 
+            if choice.isdigit():
+                return int(choice)
+            else:
+                print("Please enter number only.")
+        except Exception:
+               print("Something went wrong! Please try again.")        

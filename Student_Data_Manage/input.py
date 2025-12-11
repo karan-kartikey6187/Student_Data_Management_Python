@@ -1,15 +1,16 @@
 def input_contact():
     while True:
-            try: 
-                contact =int(input("Please Enter Your Contact: "))
-                if len(str(contact)) == 10:
-                    break
-                else:
-                    print("Invalid contact! Enter 10 digit number.")
-            except:
-                 print("Enter Only Number Not Character.")  
+        try: 
+            contact =int(input("Please Enter Your Contact: "))
+            if len(str(contact)) == 10:
+                break
+            else:
+                print("Invalid contact! Enter 10 digit number.")
+        except:
+            print("Enter Only Number Not Character.")  
 
     return contact 
+
 
 def input_contact_update():
     while True:

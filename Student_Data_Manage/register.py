@@ -3,7 +3,6 @@ import uuid
 
 def register_opration(student_data):
     print("\n>>>>>>>>>> Registration Details <<<<<<<<<<")
-
     student = {}
     student["id"] = uuid.uuid4().hex[:6]
     student["name"] = input("Please Enter Your Name: ")

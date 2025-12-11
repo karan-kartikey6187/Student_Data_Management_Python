@@ -13,20 +13,22 @@ def main_opration():
     student_data=read(json_file)
     while True:
         choice = main_menu()
-
-        if choice == 1:
-            register_opration(student_data)
-            save_data_opration(json_file,student_data) 
-        elif choice==2:
-            search_opration(student_data) 
-        elif choice==3:
-            update_opration(json_file,student_data)
-            student_data = read(json_file) 
-        elif choice==4:
-            delete_opration(json_file,student_data)
-            student_data = read(json_file) 
-        elif choice == 5:
-            print("Exiting program")
-            break
-        else:
-            print("Invalid choice")
+        try:
+            if choice == 1:
+                register_opration(student_data)
+                save_data_opration(json_file,student_data) 
+            elif choice==2:
+                search_opration(student_data) 
+            elif choice==3:
+                update_opration(json_file,student_data)
+                student_data = read(json_file) 
+            elif choice==4:
+                delete_opration(json_file,student_data)
+                student_data = read(json_file) 
+            elif choice == 5:
+                print("Exiting program")
+                break
+            else:
+                print("Invalid choice")
+        except Exception:
+               print("Something went wrong! Please try again.")        
